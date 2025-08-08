@@ -1,0 +1,2 @@
+# Praticando_gráficos_distribuição_com_Seaborn
+Praticando python com Seaborn
